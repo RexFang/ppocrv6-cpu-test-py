@@ -17,8 +17,8 @@ def main():
     )
 
     # 测试图片
-    # image_path = r"C:\Users\Administrator\Downloads\images\下载_02.png"
-    image_path = r"images/下载.jpg"
+    image_path = r"images/下载_03.png"
+    # image_path = r"images/下载.jpg"
 
     # 执行 OCR
     results = ocr.predict(image_path)
